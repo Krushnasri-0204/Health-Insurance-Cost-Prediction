@@ -1,0 +1,38 @@
+
+# Virtual environments
+insurance_env/
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+# Trained machine learning models
+artifacts/models/*.joblib
+artifacts/models/*.pkl
+
+# Virtual environments
+insurance_env/
+testing_env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+logs/*.log
